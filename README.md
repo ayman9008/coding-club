@@ -2,8 +2,6 @@
 
 Static website for [coding club] at [Qassim University]. Built plain for easier use with HTML, CSS, and no frameworks. Hosted on GitHub Pages (HTTPS + CDN), deployed automatically on every push to `main`.
 
-**Live site:** https://ayman9008.github.io/club-site/
-
 ## Architecture
 
 ![Architecture diagram](docs/architecture.svg)
