@@ -12,7 +12,7 @@ Visitors: browser, DNS, CDN edge (HTTPS), GitHub Pages origin. Developer: git pu
 <!-- not chekced yet -->
 
 ## Performance: before and after
-<!-- not checked yet -->
+<!-- shrank down assets folder from 1.45 MG to 193 KB-->
 
 ### What I changed and why
 <!-- nothing changed yet -->
