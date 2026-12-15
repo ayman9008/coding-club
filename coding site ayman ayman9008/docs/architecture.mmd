@@ -1,0 +1,10 @@
+flowchart LR
+  subgraph Delivery["Delivery path (visitors)"]
+    U[User browser] -->|1. DNS lookup| D[DNS]
+    D -->|2. resolves to CDN edge| C[CDN edge - HTTPS / TLS]
+    C -->|3. cache miss| O[Origin - GitHub Pages]
+  end
+  subgraph Deploy["Deployment path (you)"]
+    Dev[Developer] -->|git push| R[GitHub repository]
+    R -.->|automatic build and deploy| O
+  end
