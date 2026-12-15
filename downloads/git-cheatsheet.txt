@@ -1,0 +1,23 @@
+GIT CHEAT SHEET
+
+git init
+initializes a Git repo
+
+git add .
+Adds new Files
+
+git commit -m "message"
+saves a snapshot of changes
+example (git commit -m "Added login page")
+
+git push
+Upload your commits to a remote repository.
+
+git pull
+Download and integrate changes from a remote repository.
+
+git status
+Check the current state of the repo
+
+git log --oneline
+View commit history in a short format.
