@@ -1,7 +1,0 @@
-PROJECT IDEAS
-
-1. Personal portfolio for job hunting
-2. a To-do app
-3. Weather dashboard made with C++
-4. app that auto silences your phone when you enter a mosque
-(more to come)
