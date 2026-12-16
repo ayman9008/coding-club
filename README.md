@@ -12,10 +12,10 @@ Visitors: browser, DNS, CDN edge (HTTPS), GitHub Pages origin. Developer: git pu
 <!-- not chekced yet -->
 
 ## Performance: before and after
-<!-- shrank down assets folder from 1.45 MG to 193 KB-->
+shrank down assets folder from 1.45 MG to 193 KB
 
 ### What I changed and why
-<!-- nothing changed yet -->
+Changed the image type from PNG to webp to shrink size
 
 ## Repository structure
 - `*.html`: the four pages plus `404.html`
